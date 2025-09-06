@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Landing Page</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        width: 100%;
+        background-size: cover;
+        background-position: center;
+        color: #444;
+        background-color: #eee;
+        font-family: "Pacifico", cursive;
+      }
+
+      .wrapper {
+        height: 100vh;
+        overflow: hidden;
+      }
+
+      body ul li {
+        list-style: none;
+        display: flex;
+        align-items: center;
+        font-size: 18px;
+      }
+
+      body a {
+        text-decoration: none;
+        color: #444;
+        transition: all 0.3s ease;
+      }
+
+      header {
+        position: fixed;
+        width: 100%;
+        height: 60px;
+        z-index: 5;
+      }
+      nav,
+      ul,
+      li {
+        height: 100%;
+      }
+      ul {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        max-width: 1400px;
+        margin: 0 auto;
+      }
+
+      .main_section {
+        position: sticky;
+        top: 0;
+        height: 100vh;
+        z-index: 1;
+        background-color: #eee;
+      }
+      .second_section {
+        z-index: 2;
+        position: relative;
+        padding: 2rem 0;
+        background-color: #eee;
+        overflow: hidden;
+      }
+      .second_section hr {
+        width: 30%;
+        border: 1.4px solid #222;
+        transform: translateY(-17px);
+      }
+      .second_section a {
+        float: right;
+        display: inline-block;
+        background-color: #222;
+        color: #eee;
+        padding: 4px 20px;
+        transform: translateY(-170px);
+        font-size: 30px;
+      }
+      .second_section .line {
+        width: 5px;
+        height: 100%;
+        background-color: #222;
+        position: absolute;
+        left: calc(50% - 2.5px);
+        z-index: -1;
+        top: 0;
+      }
+      .glitch_img {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 15px;
+        filter: url(#kire);
+      }
+      .glitch_img img {
+        width: 100%;
+        height: 67%;
+        object-fit: cover;
+      }
+      .container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 2rem 0;
+        height: 100%;
+      }
+      .main {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 1rem;
+      }
+      .left {
+        width: 50%;
+        flex: 1;
+      }
+      .right {
+        width: 50%;
+        height: 60%;
+      }
+
+      .img {
+        width: 100%;
+        height: auto;
+        overflow: hidden;
+      }
+      .right img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        -webkit-clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+        clip-path: polygon(0 0, 100% 0, 100% 0, 0 0);
+      }
+
+      .left h1 {
+        font-size: 90px;
+        line-height: 1.2;
+        margin-bottom: 1.5rem;
+        -webkit-clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+        clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+      }
+      .left p {
+        font-size: 15px;
+        line-height: 1.5;
+        font-family: "Roboto", sans-serif;
+        -webkit-clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+        clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+      }
+      .know-more {
+        background-color: #444;
+        color: #eee;
+        border: none;
+        font-size: 15px;
+        cursor: pointer;
+        padding: 16px 32px;
+        text-decoration: none;
+        margin-top: 2rem;
+        -webkit-clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+        clip-path: polygon(0 0, 0 0, 0 100%, 0 100%);
+        display: block;
+        width: fit-content;
+      }
+      h2 {
+        font-size: 50px;
+        text-align: center;
+      }
+    </style>
+  </head>
+
+  <body>
+    <header>
+      <nav>
+        <ul>
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+        </ul>
+      </nav>
+    </header>
+    <div class="wrapper">
+      <!-- First Section -->
+      <div class="main_section">
+        <div class="container main">
+          <div class="left">
+            <h1>Travel Your Dream Place</h1>
+
+            <p>
+              Lorem, ipsum dolor sit amet consectetur adipisicing elit.
+              Voluptatum ducimus neque totam consequuntur nulla ut, placeat at
+              enim dolor. Eveniet neque debitis nisi. Recusandae voluptate nisi
+              ut quam maxime temporibus.
+            </p>
+
+            <a href="#" class="know-more" id="know-more"> Know more </a>
+          </div>
+
+          <div class="right">
+            <img src="./images/hero.jpg" alt="" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Second Section -->
+      <div class="second_section">
+        <div class="container">
+          <div class="title"><h2>View Our Work</h2></div>
+          <div class="glitch_img">
+            <img src="./images/1.jpg" class="img1" alt="" />
+            <img src="./images/2.jpg" class="img1" alt="" />
+            <img src="./images/3.jpg" class="img2" alt="" />
+          </div>
+
+          <a href="#" id="back">UP</a>
+
+          <div class="line"></div>
+
+          <svg>
+            <filter id="kire" x="0%" y="0%" width="100%" height="100%">
+              <feTurbulence
+                baseFrequency="0.03 0.05"
+                result="NOISE"
+                numOctaves="3"
+                id="turbulnce"
+              />
+              <feDisplacementMap
+                in="SourceGraphic"
+                in2="NOISE"
+                scale="20"
+              ></feDisplacementMap>
+            </filter>
+          </svg>
+        </div>
+      </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
